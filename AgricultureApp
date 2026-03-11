@@ -1,0 +1,49 @@
+import java.util.Scanner;
+
+public class AgricultureApp {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Select Region");
+        System.out.println("1. North");
+        System.out.println("2. South");
+        System.out.println("3. East");
+        System.out.println("4. West");
+
+        int choice = sc.nextInt();
+
+        switch(choice){
+
+            case 1:
+                System.out.println("North Region Crops:");
+                System.out.println("Tomato");
+                System.out.println("Brinjal");
+                break;
+
+            case 2:
+                System.out.println("South Region Crops:");
+                System.out.println("Coconut");
+                System.out.println("Banana");
+                break;
+
+            case 3:
+                System.out.println("East Region Crops:");
+                System.out.println("Paddy");
+                System.out.println("Sugarcane");
+                break;
+
+            case 4:
+                System.out.println("West Region Crops:");
+                System.out.println("Onion");
+                System.out.println("Turmeric");
+                break;
+
+            default:
+                System.out.println("Invalid Region");
+        }
+
+        sc.close();
+    }
+}
